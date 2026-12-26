@@ -109,10 +109,11 @@ a switch), glass cards, the question kit, Pick buttons and Send. You write only 
 
 ### Section numbers
 
-Number every heading, so the user can write "make 2.4 smaller": sections `<h2>1. Layout</h2>`,
-`<h2>2. Header</h2>`; the parts, options and pictures in them `<h3>1.1 A. Tabs</h3>`,
-`<h3>1.2 B. One long page</h3>`. In a new version of a page, what stayed keeps its number and new
-parts take the next free one. (Ghostex adds missing numbers itself; there, yours stay.)
+Number the headings, so the user can write "make 2.4 smaller": section headings `<h2>1. Layout</h2>`,
+`<h2>2. Header</h2>`, and the headings under them `<h3>1.1 On a phone</h3>`. Only headings: never
+bullets, paragraphs, table rows, or anything without a heading of its own. In a new version of a
+page, what stayed keeps its number and new headings take the next free one. (Ghostex adds these
+numbers itself, so leave them out there.)
 
 ### Questions
 
