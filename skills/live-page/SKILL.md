@@ -84,13 +84,14 @@ and the same file then also works as a Live page in Ghostex):
     <div class="gx-chips"><span class="gx-chip"><b>38</b> settings</span></div>
   </header>
 
+  <h2>1. Layout</h2>
   <gx-wide><div class="gx-options">
     <section data-question="Q1" data-choice="tabs">
       <span class="gx-ribbon">Recommended</span>
-      <h3>A. Tabs</h3><!-- a small but real picture of A -->
+      <h3>1.1 A. Tabs</h3><!-- a small but real picture of A -->
     </section>
     <section data-question="Q1" data-choice="one page">
-      <h3>B. One long page</h3><!-- a small but real picture of B -->
+      <h3>1.2 B. One long page</h3><!-- a small but real picture of B -->
     </section>
   </div></gx-wide>
   <gx-question tag="Q1" title="Which layout should I build?">
@@ -105,6 +106,14 @@ and the same file then also works as a Live page in Ghostex):
 
 The page is served with Ghostex's page kit (MIT, bundled in `kit/`): its theme (dark and light, with
 a switch), glass cards, the question kit, Pick buttons and Send. You write only the markup.
+
+### Section numbers
+
+Number the headings, so the user can write "make 2.4 smaller": section headings `<h2>1. Layout</h2>`,
+`<h2>2. Header</h2>`, and the headings under them `<h3>1.1 On a phone</h3>`. Only headings: never
+bullets, paragraphs, table rows, or anything without a heading of its own. In a new version of a
+page, what stayed keeps its number and new headings take the next free one. (Ghostex adds these
+numbers itself, so leave them out there.)
 
 ### Questions
 
